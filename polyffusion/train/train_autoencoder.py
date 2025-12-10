@@ -2,10 +2,10 @@
 
 import torch
 
-from data.dataloader import get_custom_train_val_dataloaders, get_train_val_dataloaders
-from dirs import *
-from models.model_autoencoder import Polyffusion_Autoencoder
-from stable_diffusion.model.autoencoder import Autoencoder, Decoder, Encoder
+from ..data.dataloader import get_custom_train_val_dataloaders, get_train_val_dataloaders
+from ..dirs import *
+from ..models.model_autoencoder import Polyffusion_Autoencoder
+from ..stable_diffusion.model.autoencoder import Autoencoder, Decoder, Encoder
 
 from . import TrainConfig
 

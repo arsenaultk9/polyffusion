@@ -1,7 +1,7 @@
 import complex_chord
 import numpy as np
-from mir.common import PACKAGE_PATH
-from mir.io.feature_io_base import *
+from ..mir.common import PACKAGE_PATH
+from ..mir.io.feature_io_base import *
 
 
 class ComplexChordIO(FeatureIO):

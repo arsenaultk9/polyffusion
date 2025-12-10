@@ -8,8 +8,8 @@ from omegaconf import OmegaConf
 from torch.utils.tensorboard.writer import SummaryWriter
 from tqdm import tqdm
 
-from dirs import *
-from utils import nested_map
+from .dirs import *
+from .utils import nested_map
 
 
 class PolyffusionLearner:

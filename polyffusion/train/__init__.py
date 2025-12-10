@@ -11,8 +11,8 @@ from omegaconf import OmegaConf
 from torch.optim import Optimizer
 from torch.utils.data import DataLoader
 
-from lightning_learner import LightningLearner
-from utils import convert_json_to_yaml
+from ..lightning_learner import LightningLearner
+from ..utils import convert_json_to_yaml
 
 
 class TrainConfig:
@@ -96,6 +96,7 @@ class TrainConfig:
             name=self.time_stamp,
         )
         trainer = Trainer(
+            num_sanity_val_steps=0,
             default_root_dir=self.output_dir,
             callbacks=[checkpoint_callback],
             max_epochs=self.params.max_epoch,

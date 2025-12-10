@@ -12,6 +12,21 @@
 }
 ```
 
+## Windows installation
+
+**Notes**: As the python echosystem evolves some of the python and pytorch version will be needed to change.
+
+```bash
+# Base install
+uv venv --python 3.13.1
+.venv/Scripts/activate
+uv sync
+
+# Pytorch cuda installation
+uv pip uninstall torch torchvision
+uv pip install torch torchvision --index-url https://download.pytorch.org/whl/cu130
+```
+
 ## Installation
 
 ```shell

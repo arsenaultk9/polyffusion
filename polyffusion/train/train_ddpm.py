@@ -1,7 +1,7 @@
-from data.dataloader import get_custom_train_val_dataloaders, get_train_val_dataloaders
-from ddpm import DenoiseDiffusion
-from ddpm.unet import UNet
-from models.model_ddpm import Polyffusion_DDPM
+from ..data.dataloader import get_custom_train_val_dataloaders, get_train_val_dataloaders
+from ..ddpm import DenoiseDiffusion
+from ..ddpm.unet import UNet
+from ..models.model_ddpm import Polyffusion_DDPM
 
 from . import *
 

@@ -1,8 +1,8 @@
 import torch
 import torch.nn as nn
 
-from ddpm import DenoiseDiffusion
-from utils import *
+from ..ddpm import DenoiseDiffusion
+from ..utils import *
 
 
 class Polyffusion_DDPM(nn.Module):

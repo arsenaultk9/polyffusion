@@ -6,8 +6,8 @@ import numpy as np
 import torch
 from torch.utils.data import Dataset
 
-from dirs import *
-from utils import (
+from ..dirs import *
+from ..utils import (
     estx_to_midi_file,
     nmat_to_pianotree_repr,
     nmat_to_prmat,

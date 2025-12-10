@@ -1,7 +1,7 @@
 import numpy as np
-from io_new.downbeat_io import DownbeatIO
-from mir import io
-from mir.extractors import ExtractorBase
+from ..io_new.downbeat_io import DownbeatIO
+from ..mir import io
+from ..mir.extractors import ExtractorBase
 from pretty_midi import PitchBend, pitch_bend_to_semitones
 
 

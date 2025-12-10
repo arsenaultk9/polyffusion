@@ -1,7 +1,7 @@
 import librosa
 import mir_eval.chord
 import numpy as np
-from mir.music_base import get_scale_and_suffix
+from .mir.music_base import get_scale_and_suffix
 
 # for cb dataset, please use
 # melody_beat_offset=+0.033

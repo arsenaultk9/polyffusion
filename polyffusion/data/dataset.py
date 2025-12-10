@@ -6,8 +6,8 @@ import numpy as np
 import torch
 from torch.utils.data import Dataset
 
-from dirs import *
-from utils import (
+from ..dirs import *
+from ..utils import (
     chd_to_midi_file,
     chd_to_onehot,
     estx_to_midi_file,

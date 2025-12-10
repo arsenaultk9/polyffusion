@@ -1,5 +1,5 @@
 import numpy as np
-from mir.extractors.extractor_base import *
+from ...mir.extractors.extractor_base import *
 
 
 class BlankMusic(ExtractorBase):

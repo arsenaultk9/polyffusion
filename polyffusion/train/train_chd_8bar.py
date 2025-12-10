@@ -1,9 +1,9 @@
 import torch
 
-from data.dataloader import get_custom_train_val_dataloaders, get_train_val_dataloaders
-from dl_modules import ChordDecoder, ChordEncoder
-from models.model_chd_8bar import Chord_8Bar
-from train.scheduler import ParameterScheduler, TeacherForcingScheduler
+from ..data.dataloader import get_custom_train_val_dataloaders, get_train_val_dataloaders
+from ..dl_modules import ChordDecoder, ChordEncoder
+from ..models.model_chd_8bar import Chord_8Bar
+from ..train.scheduler import ParameterScheduler, TeacherForcingScheduler
 
 # from stable_diffusion.model.autoencoder import Autoencoder, Encoder, Decoder
 from . import *

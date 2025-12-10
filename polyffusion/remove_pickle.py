@@ -1,7 +1,7 @@
 import pickle
 import sys
 
-from dirs import *
+from .dirs import *
 
 if __name__ == "__main__":
     remove = sys.argv[1]

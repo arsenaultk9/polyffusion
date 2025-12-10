@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "polyffusion"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "torch",
+    "imageio",
+    "jams",
+    "joblib",
+    "labml",
+    "labml_helpers",
+    "librosa",
+    "lightning",
+    "matplotlib",
+    "muspy",
+    "numpy",
+    "omegaconf",
+    "Pillow",
+    "pretty_midi",
+    "pydub",
+    "Requests",
+    "setuptools",
+    "torchvision",
+    "tqdm",
+    "wandb",
+]
+
+[tool.setuptools]
+packages = ["polyffusion"]
+
+[tool.uv.extra-build-dependencies]
+jams = ["imp"]

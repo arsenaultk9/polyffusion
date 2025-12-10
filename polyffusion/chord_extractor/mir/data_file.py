@@ -6,10 +6,10 @@ import subprocess
 import time
 from abc import ABC, abstractmethod
 
-import mir.cache
-import mir.io
+from ..mir import cache
+from ..mir import io
 from joblib import Parallel, delayed
-from mir.common import SONIC_VISUALIZER_PATH, WORKING_PATH
+from ..mir.common import SONIC_VISUALIZER_PATH, WORKING_PATH
 from pydub.utils import mediainfo
 
 

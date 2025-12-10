@@ -22,24 +22,26 @@ from os.path import join
 from pathlib import Path
 from typing import Optional
 
+# TODO: Rendu à rouler ce fichier <-------------------------------------------------------------------
+
 import numpy as np
 import torch
 from omegaconf import OmegaConf
 
-from data.datasample import DataSample
-from data.dataset import DataSampleNpz
-from data.dataset_musicalion import DataSampleNpz_Musicalion
-from data.midi_to_data import get_data_for_single_midi
-from dirs import *
-from lightning_learner import LightningLearner
-from models.model_sdf import Polyffusion_SDF
-from polydis_aftertouch import PolydisAftertouch
-from sampler_ddim import DDIMSampler
-from sampler_sdf import SDFSampler
-from stable_diffusion.latent_diffusion import LatentDiffusion
-from stable_diffusion.model.unet import UNetModel
-from stable_diffusion.sampler import DiffusionSampler
-from utils import (
+from .data.datasample import DataSample
+from .data.dataset import DataSampleNpz
+from .data.dataset_musicalion import DataSampleNpz_Musicalion
+from .data.midi_to_data import get_data_for_single_midi
+from .dirs import *
+from .lightning_learner import LightningLearner
+from .models.model_sdf import Polyffusion_SDF
+from .polydis_aftertouch import PolydisAftertouch
+from .sampler_ddim import DDIMSampler
+from .sampler_sdf import SDFSampler
+from .stable_diffusion.latent_diffusion import LatentDiffusion
+from .stable_diffusion.model.unet import UNetModel
+from .stable_diffusion.sampler import DiffusionSampler
+from .utils import (
     chd_to_midi_file,
     convert_json_to_yaml,
     estx_to_midi_file,
@@ -401,7 +403,7 @@ class Experiments:
 
 
 if __name__ == "__main__":
-    parser.add_argument("--chkpt_path", help="the path of the checkpoint to be used")
+    parser.add_argument("--chkpt_path", default="./pretrained/polydis/model_master_final.pt", help="the path of the checkpoint to be used")
     parser.add_argument(
         "--custom_params_path",
         help="the path of custom parameters, default load from 'params.yaml/json' in the parent folder of the checkpoint",

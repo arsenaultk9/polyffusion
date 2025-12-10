@@ -2,7 +2,7 @@ import hashlib
 import os
 import pickle
 
-from mir.common import WORKING_PATH
+from ..mir.common import WORKING_PATH
 
 __all__ = ["load", "save"]
 

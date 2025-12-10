@@ -1,5 +1,5 @@
-from mir.common import PACKAGE_PATH, WORKING_PATH
-from mir.data_file import DataEntry, DataPool, TextureBuilder
+from ..mir.common import PACKAGE_PATH, WORKING_PATH
+from ..mir.data_file import DataEntry, DataPool, TextureBuilder
 
 __all__ = [
     "TextureBuilder",

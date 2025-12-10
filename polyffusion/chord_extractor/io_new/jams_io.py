@@ -1,5 +1,5 @@
 import jams
-from mir.io import FeatureIO
+from ..mir.io import FeatureIO
 
 
 class JamsIO(FeatureIO):

@@ -1,9 +1,9 @@
 import subprocess
 
 import numpy as np
-from mir.cache import hasher
-from mir.common import PACKAGE_PATH, SONIC_ANNOTATOR_PATH, WORKING_PATH
-from mir.extractors.extractor_base import *
+from ...mir.cache import hasher
+from ...mir.common import PACKAGE_PATH, SONIC_ANNOTATOR_PATH, WORKING_PATH
+from ...mir.extractors.extractor_base import *
 
 
 def rewrite_extract_n3(entry, inputfilename, outputfilename):

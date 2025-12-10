@@ -1,14 +1,14 @@
 import torch
 
-from data.dataloader import get_custom_train_val_dataloaders, get_train_val_dataloaders
-from data.dataloader_musicalion import (
+from ..data.dataloader import get_custom_train_val_dataloaders, get_train_val_dataloaders
+from ..data.dataloader_musicalion import (
     get_train_val_dataloaders as get_train_val_dataloaders_musicalion,
 )
-from dirs import PT_CHD_8BAR_PATH, PT_PNOTREE_PATH, PT_POLYDIS_PATH
-from models.model_sdf import Polyffusion_SDF
-from stable_diffusion.latent_diffusion import LatentDiffusion
-from stable_diffusion.model.unet import UNetModel
-from utils import (
+from ..dirs import PT_CHD_8BAR_PATH, PT_PNOTREE_PATH, PT_POLYDIS_PATH
+from ..models.model_sdf import Polyffusion_SDF
+from ..stable_diffusion.latent_diffusion import LatentDiffusion
+from ..stable_diffusion.model.unet import UNetModel
+from ..utils import (
     load_pretrained_chd_enc_dec,
     load_pretrained_pnotree_enc_dec,
     load_pretrained_txt_enc,

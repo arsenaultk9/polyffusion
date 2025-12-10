@@ -2,8 +2,8 @@ import os
 import pickle
 from abc import ABC, abstractmethod
 
-from mir import io
-from mir.common import WORKING_PATH
+from ...mir import io
+from ...mir.common import WORKING_PATH
 
 
 def pickle_read(filename):

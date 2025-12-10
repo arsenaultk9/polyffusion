@@ -8,9 +8,9 @@ import sys
 import numpy as np
 import torch
 
-from data.midi_to_data import get_data_for_single_midi
-from dirs import *
-from utils import (
+from ..data.midi_to_data import get_data_for_single_midi
+from ..dirs import *
+from ..utils import (
     chd_to_midi_file,
     chd_to_onehot,
     estx_to_midi_file,

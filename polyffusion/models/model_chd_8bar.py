@@ -1,8 +1,8 @@
 import torch
 import torch.nn as nn
 
-from dl_modules import ChordDecoder, ChordEncoder
-from utils import *
+from ..dl_modules import ChordDecoder, ChordEncoder
+from ..utils import *
 
 
 class Chord_8Bar(nn.Module):

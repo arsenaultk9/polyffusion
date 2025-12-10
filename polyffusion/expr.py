@@ -1,9 +1,9 @@
 from omegaconf import OmegaConf
 from tqdm import tqdm
 
-from data.dataloader import get_val_dataloader
-from inference_sdf import *
-from utils import check_prmat2c_integrity, nested_map, convert_json_to_yaml
+from .data.dataloader import get_val_dataloader
+from .inference_sdf import *
+from .utils import check_prmat2c_integrity, nested_map, convert_json_to_yaml
 
 device = "cuda" if torch.cuda.is_available() else "cpu"
 

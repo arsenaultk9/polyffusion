@@ -3,8 +3,8 @@ import random
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
-from stable_diffusion.latent_diffusion import LatentDiffusion
-from utils import *
+from ..stable_diffusion.latent_diffusion import LatentDiffusion
+from ..utils import *
 
 
 class Polyffusion_SDF(nn.Module):

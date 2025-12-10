@@ -1,5 +1,5 @@
 import numpy as np
-from extractors.midi_utilities import is_percussive_channel
+from .midi_utilities import is_percussive_channel
 
 
 def get_channel_thickness(piano_roll):

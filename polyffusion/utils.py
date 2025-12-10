@@ -12,8 +12,8 @@ from omegaconf import OmegaConf
 from torch.distributions import Normal, kl_divergence
 from torch.nn.functional import interpolate
 
-from dirs import *
-from dl_modules import *
+from .dirs import *
+from .dl_modules import *
 
 
 def load_pretrained_pnotree_enc_dec(fpath, max_simu_note):

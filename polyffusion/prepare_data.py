@@ -5,7 +5,7 @@ import muspy
 import numpy as np
 from tqdm import tqdm
 
-from data.midi_to_data import *
+from .data.midi_to_data import *
 
 
 def force_length(music: muspy.music, bars=8):

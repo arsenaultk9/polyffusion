@@ -2,14 +2,14 @@ import os
 from os.path import join
 
 import numpy as np
-from chord_class import ChordClass
-from extractors.midi_utilities import (
+from .chord_class import ChordClass
+from .extractors.midi_utilities import (
     MidiBeatExtractor,
 )
-from extractors.rule_based_channel_reweight import midi_to_thickness_and_bass_weights
-from io_new.chordlab_io import ChordLabIO
-from midi_chord import ChordRecognition
-from mir import DataEntry, io
+from .extractors.rule_based_channel_reweight import midi_to_thickness_and_bass_weights
+from .io_new.chordlab_io import ChordLabIO
+from .midi_chord import ChordRecognition
+from .mir import DataEntry, io
 from tqdm import tqdm
 
 

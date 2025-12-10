@@ -4,8 +4,8 @@ import numpy as np
 import torch
 from torch.utils.data import DataLoader
 
-from data.dataset import PianoOrchDataset
-from utils import (
+from ..data.dataset import PianoOrchDataset
+from ..utils import (
     chd_pitch_shift,
     chd_to_midi_file,
     chd_to_onehot,

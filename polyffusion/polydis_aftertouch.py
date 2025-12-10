@@ -1,7 +1,7 @@
 import torch
 
-from polydis.model import DisentangleVAE
-from utils import estx_to_midi_file
+from .polydis.model import DisentangleVAE
+from .utils import estx_to_midi_file
 
 model_path = "pretrained/polydis/model_master_final.pt"
 # readme_fn = "./train.py"

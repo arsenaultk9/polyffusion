@@ -6,7 +6,7 @@ import muspy
 import numpy as np
 import pretty_midi as pm
 
-from chord_extractor import extract_chords_from_midi_file
+from ..chord_extractor import extract_chords_from_midi_file
 
 # duration of one beat
 ONE_BEAT = 0.5

@@ -8,13 +8,13 @@ import torch
 from omegaconf import OmegaConf
 from tqdm import tqdm
 
-from data.dataset import DataSampleNpz
-from ddpm import DenoiseDiffusion
-from ddpm.unet import UNet
-from ddpm.utils import gather
-from dirs import *
-from models.model_ddpm import Polyffusion_DDPM
-from utils import prmat2c_to_midi_file, show_image
+from .data.dataset import DataSampleNpz
+from .ddpm import DenoiseDiffusion
+from .ddpm.unet import UNet
+from .ddpm.utils import gather
+from .dirs import *
+from .models.model_ddpm import Polyffusion_DDPM
+from .utils import prmat2c_to_midi_file, show_image
 
 
 class Configs:
