@@ -1,5 +1,6 @@
 import numpy as np
 import torch
+from functools import partial
 from torch.utils.data import DataLoader
 
 from ..data.dataset_musicalion import PianoOrchDataset_Musicalion
@@ -57,7 +58,7 @@ def get_train_val_dataloaders(batch_size, num_workers=0, pin_memory=False, debug
         train_dataset,
         batch_size,
         True,
-        collate_fn=lambda x: collate_fn(x, shift=True),
+        collate_fn=partial(collate_fn, shift=True),
         num_workers=num_workers,
         pin_memory=pin_memory,
     )
@@ -65,7 +66,7 @@ def get_train_val_dataloaders(batch_size, num_workers=0, pin_memory=False, debug
         val_dataset,
         batch_size,
         False,
-        collate_fn=lambda x: collate_fn(x, shift=False),
+        collate_fn=partial(collate_fn, shift=False),
         num_workers=num_workers,
         pin_memory=pin_memory,
     )

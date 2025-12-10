@@ -1,4 +1,5 @@
 import os
+from functools import partial
 
 import numpy as np
 import torch
@@ -90,7 +91,7 @@ def get_custom_train_val_dataloaders(
         train_dataset,
         batch_size,
         True,
-        collate_fn=lambda x: collate_fn(x, shift=True),
+        collate_fn=partial(collate_fn, shift=True),
         num_workers=num_workers,
         pin_memory=pin_memory,
     )
@@ -98,7 +99,7 @@ def get_custom_train_val_dataloaders(
         val_dataset,
         batch_size,
         False,
-        collate_fn=lambda x: collate_fn(x, shift=False),
+        collate_fn=partial(collate_fn, shift=False),
         num_workers=num_workers,
         pin_memory=pin_memory,
     )
@@ -118,7 +119,7 @@ def get_train_val_dataloaders(
         train_dataset,
         batch_size,
         True,
-        collate_fn=lambda x: collate_fn(x, shift=True),
+        collate_fn=partial(collate_fn, shift=True),
         num_workers=num_workers,
         pin_memory=pin_memory,
     )
@@ -126,7 +127,7 @@ def get_train_val_dataloaders(
         val_dataset,
         batch_size,
         False,
-        collate_fn=lambda x: collate_fn(x, shift=False),
+        collate_fn=partial(collate_fn, shift=False),
         num_workers=num_workers,
         pin_memory=pin_memory,
     )
@@ -144,7 +145,7 @@ def get_val_dataloader(
         val_dataset,
         batch_size,
         False,
-        collate_fn=lambda x: collate_fn(x, shift=False),
+        collate_fn=partial(collate_fn, shift=False),
         num_workers=num_workers,
         pin_memory=pin_memory,
     )
