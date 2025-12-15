@@ -22,8 +22,6 @@ from os.path import join
 from pathlib import Path
 from typing import Optional
 
-# TODO: Rendu à rouler ce fichier <-------------------------------------------------------------------
-
 import numpy as np
 import torch
 from omegaconf import OmegaConf
