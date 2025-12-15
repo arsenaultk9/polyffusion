@@ -403,7 +403,7 @@ class Experiments:
 
 
 if __name__ == "__main__":
-    parser.add_argument("--chkpt_path", default="./pretrained/polydis/model_master_final.pt", help="the path of the checkpoint to be used")
+    parser.add_argument("--chkpt_path", default="./pretrained/local/chkpts/last.ckpt", help="the path of the checkpoint to be used")
     parser.add_argument(
         "--custom_params_path",
         help="the path of custom parameters, default load from 'params.yaml/json' in the parent folder of the checkpoint",
@@ -728,7 +728,7 @@ if __name__ == "__main__":
                 txt_enc,
             )
             learner = LightningLearner.load_from_checkpoint(
-                args.chkpt_path, model=init_model, optimizer=None
+                args.chkpt_path, model=init_model, optimizer=None, weights_only=False
             )
             model = learner.model.to(device)
         else:
