@@ -463,7 +463,7 @@ if __name__ == "__main__":
         help="number of ddim sampling steps, default: 50",
     )
     parser.add_argument("--repaint_n", default=1, help="n sampling steps in RePaint")
-    parser.add_argument("--length", default=0, help="the generated length (in 8-bars)")
+    parser.add_argument("--length", default=1, help="the generated length (in 8-bars)")
     # you usually don't need to use the following args
     parser.add_argument(
         "--show_image",
